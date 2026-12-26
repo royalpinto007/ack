@@ -11,12 +11,12 @@ updates:
     groups:
       compatible-updates:
         applies-to: version-updates
-        patterns: ['*']
-        update-types: ['minor', 'patch']
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
       security-patches:
         applies-to: security-updates
-        patterns: ['*']
-        update-types: ['minor', 'patch']
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
   - package-ecosystem: cargo
     directory: /
     schedule:
@@ -28,12 +28,12 @@ updates:
     groups:
       compatible-updates:
         applies-to: version-updates
-        patterns: ['*']
-        update-types: ['minor', 'patch']
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
       security-patches:
         applies-to: security-updates
-        patterns: ['*']
-        update-types: ['minor', 'patch']
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
@@ -44,9 +44,9 @@ updates:
     groups:
       compatible-updates:
         applies-to: version-updates
-        patterns: ['*']
-        update-types: ['minor', 'patch']
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
       security-patches:
         applies-to: security-updates
-        patterns: ['*']
-        update-types: ['minor', 'patch']
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
